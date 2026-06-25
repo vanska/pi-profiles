@@ -1,0 +1,14 @@
+{
+  "name": "pi-profiles",
+  "private": true,
+  "type": "module",
+  "devDependencies": {
+    "@earendil-works/pi-coding-agent": "*"
+  },
+  "dependencies": {
+    "@earendil-works/pi-tui": "*"
+  },
+  "pi": {
+    "extensions": ["./profiles.ts"]
+  }
+}
